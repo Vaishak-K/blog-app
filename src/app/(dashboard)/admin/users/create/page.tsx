@@ -96,7 +96,7 @@ export default function CreateUserPage() {
           <p className="mt-1 text-sm text-gray-500">Minimum 6 characters</p>
         </div>
 
-        <div>
+        <div className="w-20">
           <label
             htmlFor="role"
             className="block text-sm font-medium text-gray-700"
@@ -112,7 +112,7 @@ export default function CreateUserPage() {
                 role: e.target.value as "USER" | "ADMIN",
               })
             }
-            className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 sm:text-sm"
+            className="mt-1 py-2 text-center block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 sm:text-sm"
           >
             <option value="USER">User</option>
             <option value="ADMIN">Admin</option>

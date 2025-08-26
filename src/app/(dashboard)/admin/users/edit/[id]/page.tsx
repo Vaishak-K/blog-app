@@ -135,10 +135,10 @@ export default function EditUserPage() {
           </p>
         </div>
 
-        <div>
+        <div className="w-20 ">
           <label
             htmlFor="role"
-            className="block text-sm font-medium text-gray-700"
+            className="block text-sm font-medium text-gray-700 "
           >
             Role
           </label>
@@ -151,7 +151,7 @@ export default function EditUserPage() {
                 role: e.target.value as "USER" | "ADMIN",
               })
             }
-            className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 sm:text-sm"
+            className="mt-1 py-2 block w-full text-center rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 sm:text-sm"
           >
             <option value="USER">User</option>
             <option value="ADMIN">Admin</option>
